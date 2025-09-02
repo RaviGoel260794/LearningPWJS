@@ -1,0 +1,10 @@
+{
+    "environment": "dev",
+    "baseUrl": "https://login.salesforce.com",
+    "timeout": 30000,
+    "retries": 1,
+    "browsers": ["chromium", "firefox", "webkit"],
+    "excelPath": "src/test-data/devLoginData.xlsx",
+    "screenshotFolder": "src/screenshots"
+  }
+  
